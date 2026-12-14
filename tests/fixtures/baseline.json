@@ -1,0 +1,554 @@
+{
+  "config": {
+    "version": "1.0.0",
+    "seed": 1729,
+    "n": 20,
+    "k": 5,
+    "policy": "live",
+    "threshold": 75,
+    "disclosure": 0,
+    "hearsay": 0,
+    "visibility": 0,
+    "documentation": 0,
+    "noise": 1,
+    "correlation": 0,
+    "burden": false,
+    "safeguards": false,
+    "help": false,
+    "obstruction": false,
+    "forced": false
+  },
+  "draws": [
+    {
+      "id": 0,
+      "dimensions": [
+        2.488719210495911,
+        3.57107978035726,
+        3.3929203745129115,
+        2.647368753269738
+      ],
+      "work": 74.29698735798534,
+      "interview": 90.74509859749726,
+      "tie": 0.7454836361575872,
+      "appraisal": 80.07145673433871,
+      "selected": true
+    },
+    {
+      "id": 1,
+      "dimensions": [
+        2.2471623182588814,
+        2.046811993807337,
+        3.3130451926524755,
+        3.3767199722685985
+      ],
+      "work": 65.90407107066643,
+      "interview": 67.72261250099433,
+      "tie": 0.23036712501198053,
+      "appraisal": 65.61059330031173,
+      "selected": false
+    },
+    {
+      "id": 2,
+      "dimensions": [
+        2.000129713671377,
+        1.3295401374433702,
+        1.0673850728967789,
+        1.0364387733530651
+      ],
+      "work": 36.32988008489483,
+      "interview": 44.81422191218629,
+      "tie": 0.07524294196628034,
+      "appraisal": 38.30548385362909,
+      "selected": false
+    },
+    {
+      "id": 3,
+      "dimensions": [
+        2.76914032262707,
+        1.5097493746565955,
+        3.653063486196647,
+        2.8961318609470474
+      ],
+      "work": 66.41188815030905,
+      "interview": 73.6619159173473,
+      "tie": 0.41299150977283716,
+      "appraisal": 73.0244440623409,
+      "selected": true
+    },
+    {
+      "id": 4,
+      "dimensions": [
+        2.5352496764151784,
+        2.249716689849294,
+        2.042831131844347,
+        2.6526073304955595
+      ],
+      "work": 59.72135629189042,
+      "interview": 68.51685684507027,
+      "tie": 0.37056422885507345,
+      "appraisal": 54.6360640191366,
+      "selected": false
+    },
+    {
+      "id": 5,
+      "dimensions": [
+        0.7280130166447241,
+        1.3596295420539095,
+        2.6779387385921174,
+        2.4957002029719635
+      ],
+      "work": 40.73599324129868,
+      "interview": 45.18088796555232,
+      "tie": 0.8063306745607406,
+      "appraisal": 48.90176226766047,
+      "selected": false
+    },
+    {
+      "id": 6,
+      "dimensions": [
+        2.20763280222147,
+        2.6130581443398513,
+        2.5792084940001025,
+        2.6731855154810895
+      ],
+      "work": 61.91037046896789,
+      "interview": 60.6654409136579,
+      "tie": 0.4831039705313742,
+      "appraisal": 57.78452101834393,
+      "selected": false
+    },
+    {
+      "id": 7,
+      "dimensions": [
+        1.9107137951358268,
+        2.074569399361902,
+        2.061635845018337,
+        2.3648129865391874
+      ],
+      "work": 51.81704861123799,
+      "interview": 46.92573382288689,
+      "tie": 0.5951365125365555,
+      "appraisal": 56.43562880219814,
+      "selected": false
+    },
+    {
+      "id": 8,
+      "dimensions": [
+        2.9380922764491646,
+        2.873254173708423,
+        2.195251503706224,
+        2.8362111556255716
+      ],
+      "work": 68.82345930126681,
+      "interview": 70.92798226502056,
+      "tie": 0.7744078147225082,
+      "appraisal": 76.28921310965475,
+      "selected": false
+    },
+    {
+      "id": 9,
+      "dimensions": [
+        2.1865115937451405,
+        2.8377968390592434,
+        3.000020130937141,
+        3.123242573525416
+      ],
+      "work": 67.48452021170303,
+      "interview": 68.38415242978596,
+      "tie": 0.02552070515230298,
+      "appraisal": 76.02387717869097,
+      "selected": false
+    },
+    {
+      "id": 10,
+      "dimensions": [
+        2.3857288614476984,
+        2.2402425290468697,
+        2.3455512253132538,
+        2.820938855700134
+      ],
+      "work": 60.70909374927723,
+      "interview": 65.01345620877878,
+      "tie": 0.17300833179615438,
+      "appraisal": 51.493420393844715,
+      "selected": false
+    },
+    {
+      "id": 11,
+      "dimensions": [
+        2.26062974105963,
+        2.4370099506318543,
+        2.7447278731077915,
+        2.046368291064063
+      ],
+      "work": 58.96730324658013,
+      "interview": 72.67253245541403,
+      "tie": 0.8708639016840607,
+      "appraisal": 55.96215991862328,
+      "selected": false
+    },
+    {
+      "id": 12,
+      "dimensions": [
+        3.825179641405315,
+        3.050330286900732,
+        3.2025741676621267,
+        3.5125253432729524
+      ],
+      "work": 86.11038371010147,
+      "interview": 93.66725517135495,
+      "tie": 0.7455679760314524,
+      "appraisal": 84.68057942010753,
+      "selected": true
+    },
+    {
+      "id": 13,
+      "dimensions": [
+        3.4259519264077127,
+        3.0500087047097666,
+        2.2507956511964844,
+        3.55372415069157
+      ],
+      "work": 78.06223276994379,
+      "interview": 85.43373810462069,
+      "tie": 0.06640521320514381,
+      "appraisal": 75.35091554681317,
+      "selected": true
+    },
+    {
+      "id": 14,
+      "dimensions": [
+        2.7944670373980927,
+        2.4379200644707093,
+        2.697574594499697,
+        2.5716236478518693
+      ],
+      "work": 66.03457819193308,
+      "interview": 59.09532005507923,
+      "tie": 0.5455977146048099,
+      "appraisal": 74.14565799043444,
+      "selected": false
+    },
+    {
+      "id": 15,
+      "dimensions": [
+        3.4767662320218897,
+        4,
+        2.706459152570978,
+        2.917996764274478
+      ],
+      "work": 83.5439841144188,
+      "interview": 91.59791728084892,
+      "tie": 0.8369531130883843,
+      "appraisal": 86.355585328103,
+      "selected": true
+    },
+    {
+      "id": 16,
+      "dimensions": [
+        2.6545670198442144,
+        3.182292617907196,
+        3.0194882259856897,
+        2.9405285776769814
+      ],
+      "work": 72.9168743038702,
+      "interview": 68.53093061417341,
+      "tie": 0.5837262868881226,
+      "appraisal": 79.78218492661763,
+      "selected": false
+    },
+    {
+      "id": 17,
+      "dimensions": [
+        3.302128515905038,
+        2.7606725682086095,
+        3.160209111236248,
+        2.2029259271146593
+      ],
+      "work": 72.96350325722743,
+      "interview": 55.36002730691939,
+      "tie": 0.14749970892444253,
+      "appraisal": 65.8363933113906,
+      "selected": false
+    },
+    {
+      "id": 18,
+      "dimensions": [
+        1.8496142035791927,
+        2.7964545163696175,
+        2.4622437398121266,
+        3.246114295054235
+      ],
+      "work": 62.20375518295987,
+      "interview": 38.09648269709685,
+      "tie": 0.6398060724604875,
+      "appraisal": 55.76552728131631,
+      "selected": false
+    },
+    {
+      "id": 19,
+      "dimensions": [
+        2.6759099569389577,
+        3.1670766001356183,
+        2.6558515664907287,
+        3.453121068959974
+      ],
+      "work": 73.753304051317,
+      "interview": 63.482355596896966,
+      "tie": 0.8558795065619051,
+      "appraisal": 79.47198162863033,
+      "selected": false
+    }
+  ],
+  "expected": {
+    "tp": 3,
+    "fp": 2,
+    "fn": 0,
+    "tn": 15,
+    "precision": {
+      "value": 0.6
+    },
+    "recall": {
+      "value": 1
+    },
+    "fnr": {
+      "value": 0
+    },
+    "accuracy": {
+      "value": 0.9
+    },
+    "avoidable": 0,
+    "unavoidable": 0,
+    "regret": 1.4682831802015954,
+    "selectedMean": 77.68509522055169,
+    "poolMean": 65.43502936839246,
+    "recallLower": {
+      "value": 0.16666666666666666
+    },
+    "recognitionGap": {
+      "value": 0
+    }
+  },
+  "employer": [
+    {
+      "id": "S-00001",
+      "selected": true,
+      "interview": 90.74509859749726,
+      "work": 74.29698735798534,
+      "correctness": 2.488719210495911,
+      "qualified": false,
+      "appraisal": 80.07145673433871,
+      "category": "High",
+      "rank": 3
+    },
+    {
+      "id": "S-00002",
+      "selected": false,
+      "interview": 67.72261250099433,
+      "work": null,
+      "correctness": null,
+      "qualified": null,
+      "appraisal": null,
+      "category": null,
+      "rank": null
+    },
+    {
+      "id": "S-00003",
+      "selected": false,
+      "interview": 44.81422191218629,
+      "work": null,
+      "correctness": null,
+      "qualified": null,
+      "appraisal": null,
+      "category": null,
+      "rank": null
+    },
+    {
+      "id": "S-00004",
+      "selected": true,
+      "interview": 73.6619159173473,
+      "work": 66.41188815030905,
+      "correctness": 2.76914032262707,
+      "qualified": false,
+      "appraisal": 73.0244440623409,
+      "category": "Below 75",
+      "rank": 5
+    },
+    {
+      "id": "S-00005",
+      "selected": false,
+      "interview": 68.51685684507027,
+      "work": null,
+      "correctness": null,
+      "qualified": null,
+      "appraisal": null,
+      "category": null,
+      "rank": null
+    },
+    {
+      "id": "S-00006",
+      "selected": false,
+      "interview": 45.18088796555232,
+      "work": null,
+      "correctness": null,
+      "qualified": null,
+      "appraisal": null,
+      "category": null,
+      "rank": null
+    },
+    {
+      "id": "S-00007",
+      "selected": false,
+      "interview": 60.6654409136579,
+      "work": null,
+      "correctness": null,
+      "qualified": null,
+      "appraisal": null,
+      "category": null,
+      "rank": null
+    },
+    {
+      "id": "S-00008",
+      "selected": false,
+      "interview": 46.92573382288689,
+      "work": null,
+      "correctness": null,
+      "qualified": null,
+      "appraisal": null,
+      "category": null,
+      "rank": null
+    },
+    {
+      "id": "S-00009",
+      "selected": false,
+      "interview": 70.92798226502056,
+      "work": null,
+      "correctness": null,
+      "qualified": null,
+      "appraisal": null,
+      "category": null,
+      "rank": null
+    },
+    {
+      "id": "S-00010",
+      "selected": false,
+      "interview": 68.38415242978596,
+      "work": null,
+      "correctness": null,
+      "qualified": null,
+      "appraisal": null,
+      "category": null,
+      "rank": null
+    },
+    {
+      "id": "S-00011",
+      "selected": false,
+      "interview": 65.01345620877878,
+      "work": null,
+      "correctness": null,
+      "qualified": null,
+      "appraisal": null,
+      "category": null,
+      "rank": null
+    },
+    {
+      "id": "S-00012",
+      "selected": false,
+      "interview": 72.67253245541403,
+      "work": null,
+      "correctness": null,
+      "qualified": null,
+      "appraisal": null,
+      "category": null,
+      "rank": null
+    },
+    {
+      "id": "S-00013",
+      "selected": true,
+      "interview": 93.66725517135495,
+      "work": 86.11038371010147,
+      "correctness": 3.825179641405315,
+      "qualified": true,
+      "appraisal": 84.68057942010753,
+      "category": "High",
+      "rank": 2
+    },
+    {
+      "id": "S-00014",
+      "selected": true,
+      "interview": 85.43373810462069,
+      "work": 78.06223276994379,
+      "correctness": 3.4259519264077127,
+      "qualified": true,
+      "appraisal": 75.35091554681317,
+      "category": "High",
+      "rank": 4
+    },
+    {
+      "id": "S-00015",
+      "selected": false,
+      "interview": 59.09532005507923,
+      "work": null,
+      "correctness": null,
+      "qualified": null,
+      "appraisal": null,
+      "category": null,
+      "rank": null
+    },
+    {
+      "id": "S-00016",
+      "selected": true,
+      "interview": 91.59791728084892,
+      "work": 83.5439841144188,
+      "correctness": 3.4767662320218897,
+      "qualified": true,
+      "appraisal": 86.355585328103,
+      "category": "High",
+      "rank": 1
+    },
+    {
+      "id": "S-00017",
+      "selected": false,
+      "interview": 68.53093061417341,
+      "work": null,
+      "correctness": null,
+      "qualified": null,
+      "appraisal": null,
+      "category": null,
+      "rank": null
+    },
+    {
+      "id": "S-00018",
+      "selected": false,
+      "interview": 55.36002730691939,
+      "work": null,
+      "correctness": null,
+      "qualified": null,
+      "appraisal": null,
+      "category": null,
+      "rank": null
+    },
+    {
+      "id": "S-00019",
+      "selected": false,
+      "interview": 38.09648269709685,
+      "work": null,
+      "correctness": null,
+      "qualified": null,
+      "appraisal": null,
+      "category": null,
+      "rank": null
+    },
+    {
+      "id": "S-00020",
+      "selected": false,
+      "interview": 63.482355596896966,
+      "work": null,
+      "correctness": null,
+      "qualified": null,
+      "appraisal": null,
+      "category": null,
+      "rank": null
+    }
+  ]
+}
